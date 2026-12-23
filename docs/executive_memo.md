@@ -1,4 +1,5 @@
 **To:** Regional Operations Director
+
 **Subject:** Three fixes for the 10-minute promise
 
 **Problem.** Across four weeks, 77.9025% of orders arrived within 10 minutes. The city-wide average does not show where to act. The worst cells are Andheri evenings (8.2627%), Koramangala evenings (30.5785%) and Whitefield lunches (51.4986%).
