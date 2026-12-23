@@ -24,5 +24,6 @@
 
 Both medians (delivery 9.0 min, distance 1.8 km) were computed on the de-duplicated table before any value was replaced.
 
+
 ## AI help
-An AI assistant drafted the code in code/ and first drafts of this README, the files in docs/, the agent specification and the grounding pack.
+An AI assistant (Claude) drafted the code in code/ and first drafts of this README, the files in docs/, the agent specification, the grounding pack and the verification log. The Part D runs were done in Gemini.
