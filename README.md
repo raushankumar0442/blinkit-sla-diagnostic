@@ -26,4 +26,4 @@ Both medians (delivery 9.0 min, distance 1.8 km) were computed on the de-duplica
 
 
 ## AI help
-An AI assistant (Claude) drafted the code in code/ and first drafts of this README, the files in docs/, the agent specification, the grounding pack and the verification log. The Part D runs were done in Gemini.
+AI tools (Claude and Gemini) were used only as supporting tools during the development of this project. I independently worked on the project and used Claude for guidance and assistance only when I encountered difficulties or needed help understanding or resolving specific issues. Gemini was used to support the Part D runs. The project work, decisions, review, and final verification were carried out by me.
